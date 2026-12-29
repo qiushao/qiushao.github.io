@@ -340,7 +340,7 @@ second line
 <span class="token comment">[</span><span class="token variable">![可点击的搜索图标](resources/images/markdown-syntax/search.svg)</span><span class="token comment">](</span><span class="token comment">https://example.com</span><span class="token comment">)</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<figure><img src="/categories/qsnote/markdown-syntax/search.svg" style="display: block; margin: 0 auto;" alt=""/><figcaption>搜索图标</figcaption></figure>
+<figure><img style="display: block; margin: 0 auto;" src="/categories/qsnote/markdown-syntax/search.svg" alt=""/><figcaption>搜索图标</figcaption></figure>
 <figure><a href="https://example.com"><img src="/categories/qsnote/markdown-syntax/search.svg" alt="可点击的搜索图标"/></a></figure>
 <p>示例引用仓库真实资源，离线可用。迁移本文件时需一起保留资源及相对目录。普通图片语法是 <code>![替代文字](地址 "可选标题")</code>，也支持引用式 <code>![说明][图片标识]</code> 配合 <code>[图片标识]: 地址</code>。QSNote 独立图片的替代文字还可能成为图注。</p>
 <h3 id="15.-转义与-html-实体">15. 转义与 HTML 实体</h3>
@@ -419,7 +419,7 @@ second line
 <p><strong>显示效果：</strong></p>
 <ul class="contains-task-list">
 <li class="task-list-item enabled"><input type="checkbox" disabled="" class="task-list-item-checkbox"/> 编写正文</li>
-<li class="task-list-item enabled"><input checked="" type="checkbox" disabled="" class="task-list-item-checkbox"/> 准备示例</li>
+<li class="task-list-item enabled"><input type="checkbox" disabled="" class="task-list-item-checkbox" checked=""/> 准备示例</li>
 <li class="task-list-item enabled"><input type="checkbox" disabled="" class="task-list-item-checkbox"/> 核对效果</li>
 </ul>
 <p>方括号内使用空格或 <code>x</code>。QSNote 阅读预览中点击可回写源码；导出后的行为取决于输出形式。它与独立 Todo List 笔记本不同。</p>
@@ -449,7 +449,7 @@ reader@example.com
 <div class="code-toolbar"><figure data-language="markdown" class="code-block"><button type="button" class="code-copy">复制</button><pre tabindex="0" class="language-markdown"><code class="language-markdown"><span class="token variable">![搜索图标](resources/images/markdown-syntax/search.svg =128x128)</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<figure><img width="128" height="128" src="/categories/qsnote/markdown-syntax/search.svg" style="display: block; margin: 0 auto; width: 128px; height: 128px;" alt=""/><figcaption>搜索图标</figcaption></figure>
+<figure><img width="128" style="display: block; margin: 0 auto; width: 128px; height: 128px;" src="/categories/qsnote/markdown-syntax/search.svg" height="128" alt=""/><figcaption>搜索图标</figcaption></figure>
 <p>尺寸扩展使用 <code>=宽x高</code>；这是扩展语法，普通 Markdown 阅读器未必支持。</p>
 <h3 id="23.-字体颜色">23. 字体颜色</h3>
 <p><strong>使用场景：</strong> 在编辑源码时区分彩色文字。</p>
@@ -457,7 +457,7 @@ reader@example.com
 <div class="code-toolbar"><figure data-language="markdown" class="code-block"><button type="button" class="code-copy">复制</button><pre tabindex="0" class="language-markdown"><code class="language-markdown"><span class="token keyword bold">&lt;font</span> color=<span class="token string">"red"</span><span class="token keyword bold">></span>红色文字<span class="token keyword bold">&lt;/font></span>，<span class="token keyword bold">&lt;font</span> color=<span class="token string">"#008000"</span><span class="token keyword bold">></span>绿色文字<span class="token keyword bold">&lt;/font></span>。
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<p><font color="red" style="color: red;">红色文字</font>，<font color="#008000" style="color: #008000;">绿色文字</font>。</p>
+<p><font style="color: red;" color="red">红色文字</font>，<font style="color: #008000;" color="#008000">绿色文字</font>。</p>
 <p>VTextEdit 对配对 <code>&lt;font color=...></code> 的内容着色，标签仍可见；支持颜色名和十六进制，不等于支持通用 CSS。阅读区还受 HTML 过滤和主题影响，应分别检查编辑区及预览。</p>
 <h3 id="24.-行内公式">24. 行内公式</h3>
 <p><strong>使用场景：</strong> 把变量和短公式嵌入句子。</p>
@@ -465,7 +465,7 @@ reader@example.com
 <div class="code-toolbar"><figure data-language="markdown" class="code-block"><button type="button" class="code-copy">复制</button><pre tabindex="0" class="language-markdown"><code class="language-markdown">圆面积为 $S=\pi r^2$，质能关系为 $E=mc^2$。
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<p>圆面积为 <img width="70" height="20" src="/categories/qsnote/markdown-syntax/88984f68a921c309ea949c548e50f45e1a195503729f37b7b55605414e30abb0.png" style="width: 70px; vertical-align: -4px;" alt="S=\pi r^2" class="math-inline"/>，质能关系为 <img width="77" height="20" src="/categories/qsnote/markdown-syntax/9af9cde0748afd02689574cf20a8c44b60e1d2850d6a98a31823f06d38224544.png" style="width: 77px; vertical-align: -4px;" alt="E=mc^2" class="math-inline"/>。</p>
+<p>圆面积为 <img width="70" style="width: 70px; vertical-align: -4px;" src="/categories/qsnote/markdown-syntax/88984f68a921c309ea949c548e50f45e1a195503729f37b7b55605414e30abb0.png" height="20" class="math-inline" alt="S=\pi r^2"/>，质能关系为 <img width="77" style="width: 77px; vertical-align: -4px;" src="/categories/qsnote/markdown-syntax/9af9cde0748afd02689574cf20a8c44b60e1d2850d6a98a31823f06d38224544.png" height="20" class="math-inline" alt="E=mc^2"/>。</p>
 <p>使用 KaTeX 排版；美元符号紧贴公式内容。要显示字面美元符号可写 <code>\$</code>。</p>
 <h3 id="25.-独立公式与多行推导">25. 独立公式与多行推导</h3>
 <p><strong>使用场景：</strong> 展示推导过程。</p>
@@ -478,7 +478,7 @@ reader@example.com
 $$
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div class="math-block"><img width="215" height="62" src="/categories/qsnote/markdown-syntax/2d1a4c69455df685d5f53286ac5b1f8064ec03b3328ccee15efc8e38857ef298.png" style="width: 215px;" alt="\begin{aligned}&#xa;(a+b)^2 &amp;= a^2+2ab+b^2 \\&#xa;(a-b)^2 &amp;= a^2-2ab+b^2&#xa;\end{aligned}" class="math-display"/></div>
+<div class="math-block"><img width="215" style="width: 215px;" src="/categories/qsnote/markdown-syntax/2d1a4c69455df685d5f53286ac5b1f8064ec03b3328ccee15efc8e38857ef298.png" height="62" class="math-display" alt="\begin{aligned}&#xa;(a+b)^2 &amp;= a^2+2ab+b^2 \\&#xa;(a-b)^2 &amp;= a^2-2ab+b^2&#xa;\end{aligned}"/></div>
 <h3 id="26.-公式编号与行内大公式">26. 公式编号与行内大公式</h3>
 <p><strong>使用场景：</strong> 编号引用或在行内显示大尺寸运算符。</p>
 <p><strong>语法示例：</strong></p>
@@ -489,8 +489,8 @@ $$ (1)
 行内展示：$$\sum_{i=1}^{n}i$$。
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div class="math-block"><img width="89" height="25" src="/categories/qsnote/markdown-syntax/66d1371f70b14c024c3ab2e4ee790ec18b5ac507ee5ef58e91961b14acd35d5f.png" style="width: 89px;" alt="E=mc^2" class="math-display"/><span class="math-tag">(1)</span></div>
-<p>行内展示：<img width="68" height="81" src="/categories/qsnote/markdown-syntax/a39bf14330b29878fe88216193eb8cd7a2746f6742cfe82edca0f056df1d3105.png" style="width: 68px; vertical-align: -37px;" alt="\sum_{i=1}^{n}i" class="math-inline"/>。</p>
+<div class="math-block"><img width="89" style="width: 89px;" src="/categories/qsnote/markdown-syntax/66d1371f70b14c024c3ab2e4ee790ec18b5ac507ee5ef58e91961b14acd35d5f.png" height="25" class="math-display" alt="E=mc^2"/><span class="math-tag">(1)</span></div>
+<p>行内展示：<img width="68" style="width: 68px; vertical-align: -37px;" src="/categories/qsnote/markdown-syntax/a39bf14330b29878fe88216193eb8cd7a2746f6742cfe82edca0f056df1d3105.png" height="81" class="math-inline" alt="\sum_{i=1}^{n}i"/>。</p>
 <p>同行双美元使用 display 风格排版，但并不一定独占一行。</p>
 <h3 id="27.-原始公式环境与-mathjax-代码块">27. 原始公式环境与 mathjax 代码块</h3>
 <p><strong>使用场景：</strong> 兼容已有技术笔记。</p>
@@ -505,8 +505,8 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div class="math-block"><img width="81" height="51" src="/categories/qsnote/markdown-syntax/7b69455feeadd9188522173bec2fac7984bdf7f4be1a03c647f16e6dec0f1c7f.png" style="width: 81px;" alt="\begin{aligned}&#xa;x &amp;= 1+2 \\&#xa;y &amp;= 3+4&#xa;\end{aligned}" class="math-display"/></div>
-<div class="math-block"><img width="25" height="42" src="/categories/qsnote/markdown-syntax/999055c06ff89c9d242fcc7c8c52381ea950908d6df42684f8144ff0643ee43f.png" style="width: 25px;" alt="\frac{a}{b}" class="math-display"/></div>
+<div class="math-block"><img width="81" style="width: 81px;" src="/categories/qsnote/markdown-syntax/7b69455feeadd9188522173bec2fac7984bdf7f4be1a03c647f16e6dec0f1c7f.png" height="51" class="math-display" alt="\begin{aligned}&#xa;x &amp;= 1+2 \\&#xa;y &amp;= 3+4&#xa;\end{aligned}"/></div>
+<div class="math-block"><img width="25" style="width: 25px;" src="/categories/qsnote/markdown-syntax/999055c06ff89c9d242fcc7c8c52381ea950908d6df42684f8144ff0643ee43f.png" height="42" class="math-display" alt="\frac{a}{b}"/></div>
 <p><code>mathjax</code> 是兼容语言名，实际由 KaTeX 渲染。当前 article.js 只启用 dollars/raw 分隔规则；不要把 <code>\(...\)</code>、<code>\[...\]</code> 当成阅读区的通用入口（mathjax 块内另有包装剥离）。</p>
 <h2 id="四、qsnote-阅读与站点扩展">四、QSNote 阅读与站点扩展</h2>
 <h3 id="28.-脚注">28. 脚注</h3>
@@ -519,8 +519,8 @@ y &amp;= 3+4
 [^syntax-note]: 这是脚注正文，可含 **强调** 和链接。
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<p>这个结论有补充说明。<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup></p>
-<p>也可以写行内脚注。<sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup></p>
+<p>这个结论有补充说明。<sup class="footnote-ref"><a id="fnref1" href="#fn1">[1]</a></sup></p>
+<p>也可以写行内脚注。<sup class="footnote-ref"><a id="fnref2" href="#fn2">[2]</a></sup></p>
 <p>脚注通常集中显示在全文末尾；点击编号可跳转。</p>
 <h3 id="29.-上标和下标">29. 上标和下标</h3>
 <p><strong>使用场景：</strong> 写简单化学式或指数。</p>
@@ -672,7 +672,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-42" class="diagram diagram-light"><img width="385" height="450" src="/categories/qsnote/markdown-syntax/2c1f57f2793cb45177c70974e12511000796458bf1da9f19f50499baf1f6a85a.png" style="width: 385px;" alt="Mermaid 图表"/></div>
+<div id="diagram-42" class="diagram diagram-light"><img width="385" style="width: 385px;" src="/categories/qsnote/markdown-syntax/2c1f57f2793cb45177c70974e12511000796458bf1da9f19f50499baf1f6a85a.png" height="450" alt="Mermaid 图表"/></div>
 <h3 id="39.-sequencediagram">39. sequenceDiagram</h3>
 <p><strong>使用场景：</strong> 描述流程、时序、结构或计划。</p>
 <p><strong>语法示例：</strong></p>
@@ -685,7 +685,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-44" class="diagram diagram-light"><img width="450" height="347" src="/categories/qsnote/markdown-syntax/d23f130fdc98027d244e097abce6d4c0f1cf462aa9d35cf53a063ccfcb25cfcf.png" style="width: 450px;" alt="Mermaid 图表"/></div>
+<div id="diagram-44" class="diagram diagram-light"><img width="450" style="width: 450px;" src="/categories/qsnote/markdown-syntax/d23f130fdc98027d244e097abce6d4c0f1cf462aa9d35cf53a063ccfcb25cfcf.png" height="347" alt="Mermaid 图表"/></div>
 <h3 id="40.-classdiagram">40. classDiagram</h3>
 <p><strong>使用场景：</strong> 描述流程、时序、结构或计划。</p>
 <p><strong>语法示例：</strong></p>
@@ -699,7 +699,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-46" class="diagram diagram-light"><img width="147" height="308" src="/categories/qsnote/markdown-syntax/0b8e14719229afd882a98a20ce2358aa84778fc741015b6ea4e2af60f0b33566.png" style="width: 147px;" alt="Mermaid 图表"/></div>
+<div id="diagram-46" class="diagram diagram-light"><img width="147" style="width: 147px;" src="/categories/qsnote/markdown-syntax/0b8e14719229afd882a98a20ce2358aa84778fc741015b6ea4e2af60f0b33566.png" height="308" alt="Mermaid 图表"/></div>
 <h3 id="41.-gantt">41. gantt</h3>
 <p><strong>使用场景：</strong> 描述流程、时序、结构或计划。</p>
 <p><strong>语法示例：</strong></p>
@@ -715,7 +715,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-48" class="diagram diagram-light"><img width="1024" height="172" src="/categories/qsnote/markdown-syntax/1f546f38a7cd37bf7473370084ad7eff79a514529851dd61daa56c8bb75ae87d.png" style="width: 1024px;" alt="Mermaid 图表"/></div>
+<div id="diagram-48" class="diagram diagram-light"><img width="1024" style="width: 1024px;" src="/categories/qsnote/markdown-syntax/1f546f38a7cd37bf7473370084ad7eff79a514529851dd61daa56c8bb75ae87d.png" height="172" alt="Mermaid 图表"/></div>
 <h3 id="42.-饼图">42. 饼图</h3>
 <p><strong>使用场景：</strong> 描述流程、时序、结构或计划。</p>
 <p><strong>语法示例：</strong></p>
@@ -727,7 +727,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-50" class="diagram diagram-light"><img width="547" height="450" src="/categories/qsnote/markdown-syntax/8c58ae6467e6a995c77ec4717286986fdb0ade9c232a2b2917cec85db7139331.png" style="width: 547px;" alt="Mermaid 图表"/></div>
+<div id="diagram-50" class="diagram diagram-light"><img width="547" style="width: 547px;" src="/categories/qsnote/markdown-syntax/8c58ae6467e6a995c77ec4717286986fdb0ade9c232a2b2917cec85db7139331.png" height="450" alt="Mermaid 图表"/></div>
 <h3 id="43.-思维导图">43. 思维导图</h3>
 <p><strong>使用场景：</strong> 描述流程、时序、结构或计划。</p>
 <p><strong>语法示例：</strong></p>
@@ -744,7 +744,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-52" class="diagram diagram-light"><img width="411" height="142" src="/categories/qsnote/markdown-syntax/0e877b71fc78a4cd72bb9908e63137118403980241afe56ebe1a4087e5997206.png" style="width: 411px;" alt="图表"/></div>
+<div id="diagram-52" class="diagram diagram-light"><img width="411" style="width: 411px;" src="/categories/qsnote/markdown-syntax/0e877b71fc78a4cd72bb9908e63137118403980241afe56ebe1a4087e5997206.png" height="142" alt="图表"/></div>
 <h3 id="44.-xychart">44. xychart</h3>
 <p><strong>使用场景：</strong> 描述流程、时序、结构或计划。</p>
 <p><strong>语法示例：</strong></p>
@@ -758,7 +758,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-54" class="diagram diagram-light"><img width="700" height="500" src="/categories/qsnote/markdown-syntax/7a17dd70a907ebd18e00e8bd2812a715b1de1e3078f899cbf02045199caac76d.png" style="width: 700px;" alt="Mermaid 图表"/></div>
+<div id="diagram-54" class="diagram diagram-light"><img width="700" style="width: 700px;" src="/categories/qsnote/markdown-syntax/7a17dd70a907ebd18e00e8bd2812a715b1de1e3078f899cbf02045199caac76d.png" height="500" alt="Mermaid 图表"/></div>
 <h3 id="45.-flowchart">45. flowchart</h3>
 <p><strong>使用场景：</strong> 使用简洁 DSL 描述流程分支。</p>
 <p><strong>语法示例：</strong></p>
@@ -773,7 +773,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-56" class="diagram diagram-light"><img width="161" height="387" src="/categories/qsnote/markdown-syntax/538aede4da6030a0a74262e5d1f722a29b048df930ef80cc31c64aab6757442e.png" style="width: 161px;" alt="图表"/></div>
+<div id="diagram-56" class="diagram diagram-light"><img width="161" style="width: 161px;" src="/categories/qsnote/markdown-syntax/538aede4da6030a0a74262e5d1f722a29b048df930ef80cc31c64aab6757442e.png" height="387" alt="图表"/></div>
 <h3 id="46.-dot">46. dot</h3>
 <p><strong>使用场景：</strong> 展示依赖和关系网络。</p>
 <p><strong>语法示例：</strong></p>
@@ -788,7 +788,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-58" class="diagram diagram-light"><img width="442" height="65" src="/categories/qsnote/markdown-syntax/6bb5d3d193e421194e981b4b729514167ef787bf27ee426ac4691bd93766608d.png" style="width: 442px;" alt="图表"/></div>
+<div id="diagram-58" class="diagram diagram-light"><img width="442" style="width: 442px;" src="/categories/qsnote/markdown-syntax/6bb5d3d193e421194e981b4b729514167ef787bf27ee426ac4691bd93766608d.png" height="65" alt="图表"/></div>
 <p>别名 <code>graphviz</code>；还支持 neato、twopi、circo、fdp、sfdp、osage、patchwork 布局入口。</p>
 <h3 id="47.-wavedrom">47. wavedrom</h3>
 <p><strong>使用场景：</strong> 展示数字信号时序。</p>
@@ -804,7 +804,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-60" class="diagram diagram-light"><img width="412" height="102" src="/categories/qsnote/markdown-syntax/90bcf38605c9ab92f6d6f010f9be50e8a313f5f589f9c45fe4e01c1a05428e95.png" style="width: 412px;" alt="图表"/></div>
+<div id="diagram-60" class="diagram diagram-light"><img width="412" style="width: 412px;" src="/categories/qsnote/markdown-syntax/90bcf38605c9ab92f6d6f010f9be50e8a313f5f589f9c45fe4e01c1a05428e95.png" height="102" alt="图表"/></div>
 <p>别名 <code>wave</code>；使用合法 JSON。</p>
 <h3 id="48.-plantuml">48. plantuml</h3>
 <p><strong>使用场景：</strong> 编写 UML 时序图。</p>
@@ -819,23 +819,24 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-62" class="diagram diagram-light"><img width="177" height="258" src="/categories/qsnote/markdown-syntax/fd63451d19c6fbf5a300be041a9514c500bc842a83be2a5ed70df93f21a1982d.png" style="width: 177px;" alt="PlantUML 图表"/></div>
+<div id="diagram-62" class="diagram diagram-light"><img width="177" style="width: 177px;" src="/categories/qsnote/markdown-syntax/fd63451d19c6fbf5a300be041a9514c500bc842a83be2a5ed70df93f21a1982d.png" height="258" alt="PlantUML 图表"/></div>
 <p>别名 <code>puml</code>；需要本地 PlantUML，某些图还需 Graphviz，JAR 运行需 Java。缺少环境时会显示错误而非图形。</p>
 <h3 id="49.-plot">49. plot</h3>
 <p>plot 是 QSNote 全新实现的简单画函数曲线的方案，功能简单，胜在语法也简单。</p>
 <p><strong>使用场景：</strong> 用每行一个表达式快速画函数曲线。</p>
 <p><strong>语法示例：</strong></p>
 <div class="code-toolbar"><figure data-language="markdown" class="code-block"><button type="button" class="code-copy">复制</button><pre tabindex="0" class="language-markdown"><code class="language-markdown"><span class="token variable">```plot</span>
-<span class="token variable">title: 三角函数</span>
-<span class="token variable">x: -2*pi..2*pi</span>
-<span class="token variable">y: -2..2</span>
+<span class="token variable">title: 阻尼正弦与包络线</span>
+<span class="token variable">x: 0..4*pi</span>
+<span class="token variable">y: -1.2..1.2</span>
 <span class="token variable">height: 300</span>
-<span class="token variable">sin(x) # 正弦</span>
-<span class="token variable">cos(x) # 余弦</span>
+<span class="token variable">exp(-0.2*x)*sin(2*x) # 阻尼振荡</span>
+<span class="token variable">exp(-0.2*x) # 上包络线</span>
+<span class="token variable">-exp(-0.2*x) # 下包络线</span>
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-64" class="diagram diagram-light"><img width="992" height="372" src="/categories/qsnote/markdown-syntax/2a2637644c168874b1abac83151b7c2c5de1868ab13babbd3d409cf36d4cc487.png" style="width: 992px;" alt="图表"/></div>
+<div id="diagram-64" class="diagram diagram-light"><img width="992" style="width: 992px;" src="/categories/qsnote/markdown-syntax/cc0616183184afc0c4a0f5fbe6ef29f756b2df0c44885c3ce83116cca4472203.png" height="372" alt="图表"/></div>
 <p>最多八条曲线；title、x、y、height 设置标题、范围和高度，# 后为曲线标签。</p>
 <h3 id="50.-function-plot">50. function-plot</h3>
 <p><code>function-plot</code> 完整移植了 <a href="https://github.com/mauriciopoppe/function-plot">https://github.com/mauriciopoppe/function-plot</a> 的功能， 完整语法示例请参考 <a href="https://mauriciopoppe.github.io/function-plot/">function-plot-examples</a></p>
@@ -851,7 +852,7 @@ y &amp;= 3+4
 <span class="token variable">```</span>
 </code></pre></figure></div>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-66" class="diagram"><img width="992" height="400" src="/categories/qsnote/markdown-syntax/e57372368bf3d2d48ec02fc10209c69e0affac22c44a6ffaf9d17e48fc02f073.png" style="width: 992px;" alt="图表"/></div>
+<div id="diagram-66" class="diagram"><img width="992" style="width: 992px;" src="/categories/qsnote/markdown-syntax/e57372368bf3d2d48ec02fc10209c69e0affac22c44a6ffaf9d17e48fc02f073.png" height="400" alt="图表"/></div>
 <p>配置对象支持 JSON5，不执行 JavaScript 回调。默认关闭交互；disableZoom: false 可开启缩放。</p>
 <h3 id="51.-pyplot">51. pyplot</h3>
 <p>完整的 python matplotlib 绘图支持。</p>
@@ -900,7 +901,7 @@ y &amp;= 3+4
 ```
 </code></pre></figure>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-70" class="diagram"><img width="992" height="632" src="/categories/qsnote/markdown-syntax/b03e853c5daf4a1c9f96aa2a5002fca49993c4108be1971b9b3c3b0757ab231f.png" style="width: 992px;" alt="图表"/></div>
+<div id="diagram-70" class="diagram"><img width="992" style="width: 992px;" src="/categories/qsnote/markdown-syntax/b03e853c5daf4a1c9f96aa2a5002fca49993c4108be1971b9b3c3b0757ab231f.png" height="632" alt="图表"/></div>
 <p>更复杂的示例：</p>
 <figure class="code-block"><button type="button" class="code-copy">复制</button><pre><code>```layer-arch
 @title 微服务系统分层架构图
@@ -959,7 +960,7 @@ y &amp;= 3+4
 ```
 </code></pre></figure>
 <p><strong>显示效果：</strong></p>
-<div id="diagram-72" class="diagram"><img width="1056" height="1162" src="/categories/qsnote/markdown-syntax/1033d71ef58e110bb7846658f8f37312426c3b8c9ddfc3f5eb9d264ed5f02740.png" style="width: 1056px;" alt="图表"/></div>
+<div id="diagram-72" class="diagram"><img width="1056" style="width: 1056px;" src="/categories/qsnote/markdown-syntax/1033d71ef58e110bb7846658f8f37312426c3b8c9ddfc3f5eb9d264ed5f02740.png" height="1162" alt="图表"/></div>
 <hr class="footnotes-sep"/><section class="footnotes"><ol class="footnotes-list"><li id="fn1" class="footnote-item"><p>这是脚注正文，可含 <strong>强调</strong> 和链接。 <a href="#fnref1" class="footnote-backref">↩︎</a></p>
 </li><li id="fn2" class="footnote-item"><p>这里是行内说明。 <a href="#fnref2" class="footnote-backref">↩︎</a></p></li></ol></section></article></div>
 <div class="article-footer">
