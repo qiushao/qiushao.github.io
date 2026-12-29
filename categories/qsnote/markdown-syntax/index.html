@@ -855,8 +855,10 @@ y &amp;= 3+4
 <div id="diagram-66" class="diagram"><img width="992" style="width: 992px;" src="/categories/qsnote/markdown-syntax/e57372368bf3d2d48ec02fc10209c69e0affac22c44a6ffaf9d17e48fc02f073.png" height="400" alt="图表"/></div>
 <p>配置对象支持 JSON5，不执行 JavaScript 回调。默认关闭交互；disableZoom: false 可开启缩放。</p>
 <h3 id="51.-pyplot">51. pyplot</h3>
-<p>完整的 python matplotlib 绘图支持。</p>
-<p><strong>使用场景：</strong> 执行 Python 并生成 matplotlib 静态图。</p>
+<p>完整的 python matplotlib 绘图支持。
+以前是用python 脚本生成 png 图片之后，再从 markdown 中引用。后续图表得更新的话，得同时维护 python 脚本，图片，以及 markdown。
+可以在 markdown 中用 pyplot 绘制图表后，就只需要维护 markdown 就可以啦，当然代价是得用 qsnote 阅读，或者导致电子书。</p>
+<p><strong>使用场景：</strong> 需要非常复杂的科学绘图，执行 Python 并生成 matplotlib 静态图。</p>
 <p><strong>语法示例：</strong></p>
 <div class="code-toolbar"><figure data-language="markdown" class="code-block"><button type="button" class="code-copy">复制</button><pre tabindex="0" class="language-markdown"><code class="language-markdown"><span class="token variable">```pyplot</span>
 <span class="token variable">import numpy as np</span>
